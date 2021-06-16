@@ -1,0 +1,1 @@
+[ESbuild](https://esbuild.github.io/) is an alternative to webpack.
